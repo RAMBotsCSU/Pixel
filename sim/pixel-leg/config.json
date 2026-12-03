@@ -1,0 +1,21 @@
+{
+  "url": "https://cad.onshape.com/documents/d2262bc49f439b2f0fc4d893/w/fa0a43a0865e04a6c3efe7ea/e/0348d4860d72b63d3672bf0e",
+  "output_format": "mujoco",
+  "robot_name": "pixel_leg",
+  "freejoint": false,
+  "ignore": ["*SHCS*", "*screw*", "*locknut*"],
+  "joint_properties": {
+    "*": {
+      "actuated": true,
+      "type": "position",
+      "kp": 50,
+      "forcerange": 60,
+      "armature": 0.01,
+      "damping": 0.1,
+      "frictionloss": 0.05
+    },
+    "rod_upper": { "actuated": false, "damping": 0.01 },
+    "knee": { "actuated": false, "damping": 0.01 },
+    "hoof": { "actuated": false, "damping": 0.05 }
+  }
+}

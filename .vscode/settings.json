@@ -1,0 +1,5 @@
+{
+  "files.watcherExclude": { "**/.venv/**": true, "**/assets/**": true },
+  "search.exclude": { "**/.venv": true },
+  "files.exclude": { "**/.venv": true }
+}

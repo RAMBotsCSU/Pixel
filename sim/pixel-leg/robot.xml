@@ -1,0 +1,231 @@
+<?xml version="1.0" ?>
+<!-- Generated using onshape-to-robot -->
+<!-- Onshape https://cad.onshape.com/documents/d2262bc49f439b2f0fc4d893/w/fa0a43a0865e04a6c3efe7ea/e/0348d4860d72b63d3672bf0e -->
+<mujoco model="pixel_leg">
+  <compiler angle="radian" meshdir="assets" autolimits="true"/>
+  <default>
+    <default class="pixel_leg">
+      <joint frictionloss="0.1" armature="0.005"/>
+      <position kp="50" dampratio="1"/>
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2"/>
+      </default>
+      <default class="collision">
+        <geom group="3"/>
+      </default>
+    </default>
+  </default>
+  <worldbody>
+    <!-- Link robstride_03_simple -->
+    <body name="robstride_03_simple" pos="0 0 0" quat="1 0 0 0" childclass="pixel_leg">
+      <inertial pos="-3.46e-10 -0.0304262 0.700327" mass="0.872141" fullinertia="0.000715853 0.00101277 0.00069921 7e-12 -1.9e-11 1.11874e-06"/>
+      <!-- Part rs03_horn -->
+      <geom type="mesh" class="visual" pos="-0 -0.0541 0.7" quat="0.5 -0.5 -0.5 -0.5" mesh="rs03_horn" material="rs03_horn_material"/>
+      <geom type="mesh" class="collision" pos="-0 -0.0541 0.7" quat="0.5 -0.5 -0.5 -0.5" mesh="rs03_horn" material="rs03_horn_material"/>
+      <!-- Part rs03_main -->
+      <geom type="mesh" class="visual" pos="-0 -0.0541 0.7" quat="0.5 -0.5 -0.5 -0.5" mesh="rs03_main" material="rs03_main_material"/>
+      <geom type="mesh" class="collision" pos="-0 -0.0541 0.7" quat="0.5 -0.5 -0.5 -0.5" mesh="rs03_main" material="rs03_main_material"/>
+      <!-- Link leg_interface_subassembly -->
+      <body name="leg_interface_subassembly" pos="-0 -0.0566 0.7" quat="0.5 -0.5 -0.5 -0.5">
+        <!-- Joint from robstride_03_simple to leg_interface_subassembly -->
+        <joint axis="0 0 1" name="shoulder" type="hinge" frictionloss="0.05" armature="0.01" damping="0.1"/>
+        <inertial pos="-0.0240627 -0.0161805 -0.0564863" mass="3.08493" fullinertia="0.012336 0.0169766 0.0215506 -0.00692208 -0.00293536 -0.00196558"/>
+        <!-- Part 9x14mm_axle__threaded -->
+        <geom type="mesh" class="visual" pos="0 0 -0.1116" quat="0.552414 -0.552414 0.441405 -0.441405" mesh="9x14mm_axle__threaded" material="9x14mm_axle__threaded_material"/>
+        <geom type="mesh" class="collision" pos="0 0 -0.1116" quat="0.552414 -0.552414 0.441405 -0.441405" mesh="9x14mm_axle__threaded" material="9x14mm_axle__threaded_material"/>
+        <!-- Part rs03_horn_2 -->
+        <geom type="mesh" class="visual" pos="0 0 -0.0736" quat="0.781232 -0 -0 -0.624241" mesh="rs03_horn" material="rs03_horn_material"/>
+        <geom type="mesh" class="collision" pos="0 0 -0.0736" quat="0.781232 -0 -0 -0.624241" mesh="rs03_horn" material="rs03_horn_material"/>
+        <!-- Part rs03_main_2 -->
+        <geom type="mesh" class="visual" pos="0 0 -0.0736" quat="0.781232 -0 -0 -0.624241" mesh="rs03_main" material="rs03_main_material"/>
+        <geom type="mesh" class="collision" pos="0 0 -0.0736" quat="0.781232 -0 -0 -0.624241" mesh="rs03_main" material="rs03_main_material"/>
+        <!-- Part m5x25_shcs -->
+        <!-- Part thigh_2___face_plate -->
+        <geom type="mesh" class="visual" pos="-0.194022 -0.153244 -0.0836" quat="0.552414 -0.552414 0.441405 -0.441405" mesh="thigh_2___face_plate" material="thigh_2___face_plate_material"/>
+        <geom type="mesh" class="collision" pos="-0.194022 -0.153244 -0.0836" quat="0.552414 -0.552414 0.441405 -0.441405" mesh="thigh_2___face_plate" material="thigh_2___face_plate_material"/>
+        <!-- Part 20mmodbearing -->
+        <geom type="mesh" class="visual" pos="-0.19768 -0.153044 -0.1056" quat="0.441405 0.441405 0.552414 0.552414" mesh="20mmodbearing" material="20mmodbearing_material"/>
+        <geom type="mesh" class="collision" pos="-0.19768 -0.153044 -0.1056" quat="0.441405 0.441405 0.552414 0.552414" mesh="20mmodbearing" material="20mmodbearing_material"/>
+        <!-- Part 20mmodbearing_2 -->
+        <geom type="mesh" class="visual" pos="-0.19768 -0.153044 -0.0826" quat="0.441405 -0.441405 -0.552414 0.552414" mesh="20mmodbearing" material="20mmodbearing_material"/>
+        <geom type="mesh" class="collision" pos="-0.19768 -0.153044 -0.0826" quat="0.441405 -0.441405 -0.552414 0.552414" mesh="20mmodbearing" material="20mmodbearing_material"/>
+        <!-- Part m5x25_shcs_2 -->
+        <!-- Part m5x25_shcs_3 -->
+        <!-- Part 20mmodbearing_3 -->
+        <geom type="mesh" class="visual" pos="0 0 -0.1056" quat="0.552414 0.552414 -0.441405 -0.441405" mesh="20mmodbearing" material="20mmodbearing_material"/>
+        <geom type="mesh" class="collision" pos="0 0 -0.1056" quat="0.552414 0.552414 -0.441405 -0.441405" mesh="20mmodbearing" material="20mmodbearing_material"/>
+        <!-- Part m5x25_shcs_4 -->
+        <!-- Part m5x25_shcs_5 -->
+        <!-- Part m5x25_shcs_6 -->
+        <!-- Part m5x25_shcs_7 -->
+        <!-- Part thigh_1 -->
+        <geom type="mesh" class="visual" pos="-0.207306 -0.139845 -0.0831" quat="0.441405 0.441405 0.552414 0.552414" mesh="thigh_1" material="thigh_1_material"/>
+        <geom type="mesh" class="collision" pos="-0.207306 -0.139845 -0.0831" quat="0.441405 0.441405 0.552414 0.552414" mesh="thigh_1" material="thigh_1_material"/>
+        <!-- Part m4x20_cs_screw -->
+        <!-- Part ls_locking_collar -->
+        <geom type="mesh" class="visual" pos="0 -0 -0.0195" quat="0.624241 -0 0 0.781232" mesh="ls_locking_collar" material="ls_locking_collar_material"/>
+        <geom type="mesh" class="collision" pos="0 -0 -0.0195" quat="0.624241 -0 0 0.781232" mesh="ls_locking_collar" material="ls_locking_collar_material"/>
+        <!-- Part legshoulderinterface -->
+        <geom type="mesh" class="visual" pos="0 -0 -0.0195" quat="0.624241 -0 0 0.781232" mesh="legshoulderinterface" material="legshoulderinterface_material"/>
+        <geom type="mesh" class="collision" pos="0 -0 -0.0195" quat="0.624241 -0 0 0.781232" mesh="legshoulderinterface" material="legshoulderinterface_material"/>
+        <!-- Part legshoulderinterface_2 -->
+        <geom type="mesh" class="visual" pos="0 -0 -0.0195" quat="0.624241 -0 0 0.781232" mesh="legshoulderinterface__2" material="legshoulderinterface__2_material"/>
+        <geom type="mesh" class="collision" pos="0 -0 -0.0195" quat="0.624241 -0 0 0.781232" mesh="legshoulderinterface__2" material="legshoulderinterface__2_material"/>
+        <!-- Part m4x20_cs_screw_2 -->
+        <!-- Part m4x20_cs_screw_3 -->
+        <!-- Part m4x20_cs_screw_4 -->
+        <!-- Part m4x20_cs_screw_5 -->
+        <!-- Part m4x20_cs_screw_6 -->
+        <!-- Part m4x20_cs_screw_7 -->
+        <!-- Part m4x20_cs_screw_8 -->
+        <!-- Link shortlinkassembly -->
+        <body name="shortlinkassembly" pos="0 0 -0.0761" quat="0.781232 -0 -0 -0.624241">
+          <!-- Joint from leg_interface_subassembly to shortlinkassembly -->
+          <joint axis="0 0 1" name="knee_drive" type="hinge" frictionloss="0.05" armature="0.01" damping="0.1"/>
+          <inertial pos="0.0114536 0.000209493 -0.0171097" mass="0.0934484" fullinertia="1.90345e-05 4.11913e-05 4.50576e-05 -4.05396e-07 6.10828e-06 1.11724e-07"/>
+          <!-- Part shouldercoupler -->
+          <geom type="mesh" class="visual" pos="-0.231356 -0.0949037 -0.00675" quat="0.495407 0.495407 0.504551 0.504551" mesh="shouldercoupler" material="shouldercoupler_material"/>
+          <geom type="mesh" class="collision" pos="-0.231356 -0.0949037 -0.00675" quat="0.495407 0.495407 0.504551 0.504551" mesh="shouldercoupler" material="shouldercoupler_material"/>
+          <!-- Part 20mmodbearing_4 -->
+          <geom type="mesh" class="visual" pos="0 -0 -0.021" quat="0.495407 0.495407 0.504551 0.504551" mesh="20mmodbearing" material="20mmodbearing_material"/>
+          <geom type="mesh" class="collision" pos="0 -0 -0.021" quat="0.495407 0.495407 0.504551 0.504551" mesh="20mmodbearing" material="20mmodbearing_material"/>
+          <!-- Part 16mmodbearing -->
+          <geom type="mesh" class="visual" pos="0.0349941 0.000640064 -0.0262929" quat="0.495407 -0.495407 -0.504551 0.504551" mesh="16mmodbearing" material="16mmodbearing_material"/>
+          <geom type="mesh" class="collision" pos="0.0349941 0.000640064 -0.0262929" quat="0.495407 -0.495407 -0.504551 0.504551" mesh="16mmodbearing" material="16mmodbearing_material"/>
+          <!-- Part shoulderlink -->
+          <geom type="mesh" class="visual" pos="0.0349941 0.000640064 -0.0285" quat="0.495407 -0.495407 -0.504551 0.504551" mesh="shoulderlink" material="shoulderlink_material"/>
+          <geom type="mesh" class="collision" pos="0.0349941 0.000640064 -0.0285" quat="0.495407 -0.495407 -0.504551 0.504551" mesh="shoulderlink" material="shoulderlink_material"/>
+          <!-- Link thighlink -->
+          <body name="thighlink" pos="0.0349941 0.000640064 -0.0205" quat="0 0.5373 0.843391 -0">
+            <!-- Joint from shortlinkassembly to thighlink -->
+            <joint axis="0 0 1" name="rod_upper" type="hinge" frictionloss="0.05" armature="0.01" damping="0.01"/>
+            <inertial pos="-0.125 0 -0.0025" mass="0.31336" fullinertia="2.45753e-05 0.00180669 0.00182996 -0 0 0"/>
+            <!-- Part thighlink -->
+            <geom type="mesh" class="visual" pos="-0.25 -0.015 -0.005" quat="0.707107 -0.707107 -0 0" mesh="thighlink" material="thighlink_material"/>
+            <geom type="mesh" class="collision" pos="-0.25 -0.015 -0.005" quat="0.707107 -0.707107 -0 0" mesh="thighlink" material="thighlink_material"/>
+            <!-- Frame closing_knee_rod_1 -->
+            <site group="3" name="closing_knee_rod_1" pos="-0.25 0 0" quat="1 -0 0 -0"/>
+            <!-- Frame closing_knee_rod_1_z -->
+            <site group="3" name="closing_knee_rod_1_z" pos="-0.25 0 0.1" quat="1 -0 0 -0"/>
+          </body>
+        </body>
+        <!-- Link shin_assembly -->
+        <body name="shin_assembly" pos="-0.19768 -0.153044 -0.1051" quat="0 -0.5284 0.848995 0">
+          <!-- Joint from leg_interface_subassembly to shin_assembly -->
+          <joint axis="0 0 1" name="knee" type="hinge" frictionloss="0.05" armature="0.01" damping="0.01"/>
+          <inertial pos="-0.00348962 0.0844498 -0.00892731" mass="0.739856" fullinertia="0.0048655 0.000298724 0.0051074 0.000349396 2.15292e-07 8.74363e-06"/>
+          <!-- Part parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab -->
+          <geom type="mesh" class="visual" pos="-0.00749882 0.107238 -0.01" quat="1 -0 -0 0" mesh="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab" material="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab_material"/>
+          <geom type="mesh" class="collision" pos="-0.00749882 0.107238 -0.01" quat="1 -0 -0 0" mesh="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab" material="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab_material"/>
+          <!-- Part 20mmodbearing_5 -->
+          <geom type="mesh" class="visual" pos="0 0 -0.0143" quat="0 0 -0.707107 -0.707107" mesh="20mmodbearing" material="20mmodbearing_material"/>
+          <geom type="mesh" class="collision" pos="0 0 -0.0143" quat="0 0 -0.707107 -0.707107" mesh="20mmodbearing" material="20mmodbearing_material"/>
+          <!-- Part shin_1 -->
+          <geom type="mesh" class="visual" pos="-0.0149976 0.214476 -0.022" quat="0.707107 0.707107 -0 -0" mesh="shin_1" material="shin_1_material"/>
+          <geom type="mesh" class="collision" pos="-0.0149976 0.214476 -0.022" quat="0.707107 0.707107 -0 -0" mesh="shin_1" material="shin_1_material"/>
+          <!-- Part 20mmodbearing_6 -->
+          <geom type="mesh" class="visual" pos="-0.0149976 0.214476 -0.0045" quat="0 0 0.707107 0.707107" mesh="20mmodbearing" material="20mmodbearing_material"/>
+          <geom type="mesh" class="collision" pos="-0.0149976 0.214476 -0.0045" quat="0 0 0.707107 0.707107" mesh="20mmodbearing" material="20mmodbearing_material"/>
+          <!-- Part 16mmodbearing_2 -->
+          <geom type="mesh" class="visual" pos="0.0268116 -0.0224976 -0.0075" quat="0 -0 -0.707107 0.707107" mesh="16mmodbearing" material="16mmodbearing_material"/>
+          <geom type="mesh" class="collision" pos="0.0268116 -0.0224976 -0.0075" quat="0 -0 -0.707107 0.707107" mesh="16mmodbearing" material="16mmodbearing_material"/>
+          <!-- Part shin_2 -->
+          <geom type="mesh" class="visual" pos="-0.0149976 0.214476 -0.0218" quat="0.707107 0.707107 0 0" mesh="shin_2" material="shin_2_material"/>
+          <geom type="mesh" class="collision" pos="-0.0149976 0.214476 -0.0218" quat="0.707107 0.707107 0 0" mesh="shin_2" material="shin_2_material"/>
+          <!-- Part parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab_2 -->
+          <geom type="mesh" class="visual" pos="-0.00349634 0.05 -0.01" quat="1 -0 -0 0" mesh="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab" material="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab_material"/>
+          <geom type="mesh" class="collision" pos="-0.00349634 0.05 -0.01" quat="1 -0 -0 0" mesh="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab" material="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab_material"/>
+          <!-- Part 20mmodbearing_7 -->
+          <geom type="mesh" class="visual" pos="-0.0149976 0.214476 -0.0173" quat="0.5 -0.5 -0.5 0.5" mesh="20mmodbearing" material="20mmodbearing_material"/>
+          <geom type="mesh" class="collision" pos="-0.0149976 0.214476 -0.0173" quat="0.5 -0.5 -0.5 0.5" mesh="20mmodbearing" material="20mmodbearing_material"/>
+          <!-- Part parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab_3 -->
+          <geom type="mesh" class="visual" pos="-0.0115013 0.164476 -0.01" quat="1 -0 -0 0" mesh="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab" material="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab_material"/>
+          <geom type="mesh" class="collision" pos="-0.0115013 0.164476 -0.01" quat="1 -0 -0 0" mesh="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab" material="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab_material"/>
+          <!-- Part 16mmodbearing_3 -->
+          <geom type="mesh" class="visual" pos="0.0268116 -0.0224976 -0.0143" quat="0 0 -0.707107 -0.707107" mesh="16mmodbearing" material="16mmodbearing_material"/>
+          <geom type="mesh" class="collision" pos="0.0268116 -0.0224976 -0.0143" quat="0 0 -0.707107 -0.707107" mesh="16mmodbearing" material="16mmodbearing_material"/>
+          <!-- Part 20mmodbearing_8 -->
+          <geom type="mesh" class="visual" pos="0 -0 -0.0015" quat="0 0 0.707107 0.707107" mesh="20mmodbearing" material="20mmodbearing_material"/>
+          <geom type="mesh" class="collision" pos="0 -0 -0.0015" quat="0 0 0.707107 0.707107" mesh="20mmodbearing" material="20mmodbearing_material"/>
+          <!-- Frame closing_knee_rod_2 -->
+          <site group="3" name="closing_knee_rod_2" pos="0.0268116 -0.0224976 -0.0085" quat="0 -0 -0 1"/>
+          <!-- Frame closing_knee_rod_2_z -->
+          <site group="3" name="closing_knee_rod_2_z" pos="0.0268116 -0.0224976 0.0915" quat="0 -0 -0 1"/>
+          <!-- Link 9x80mm_axle -->
+          <body name="9x80mm_axle" pos="-0.0149976 0.214476 0.013" quat="0 -0.123148 -0.992388 -0">
+            <!-- Joint from shin_assembly to 9x80mm_axle -->
+            <joint axis="0 0 1" name="hoof" type="hinge" frictionloss="0.05" armature="0.01" damping="0.05"/>
+            <inertial pos="0.00673067 0.0162775 0.0250568" mass="0.412837" fullinertia="0.000367873 0.000629469 0.00048206 -1.40484e-05 1.29315e-07 3.5576e-07"/>
+            <!-- Part 9x80mm_axle -->
+            <geom type="mesh" class="visual" pos="0 0 0.0217655" quat="0.5 0.5 -0.5 -0.5" mesh="9x80mm_axle" material="9x80mm_axle_material"/>
+            <geom type="mesh" class="collision" pos="0 0 0.0217655" quat="0.5 0.5 -0.5 -0.5" mesh="9x80mm_axle" material="9x80mm_axle_material"/>
+            <!-- Part top_hoof -->
+            <geom type="mesh" class="visual" pos="0.003 0.04 0.025" quat="0.707107 0.707107 0 -0" mesh="top_hoof" material="top_hoof_material"/>
+            <geom type="mesh" class="collision" pos="0.003 0.04 0.025" quat="0.707107 0.707107 0 -0" mesh="top_hoof" material="top_hoof_material"/>
+            <!-- Part bottom_hoof -->
+            <geom type="mesh" class="visual" pos="0.00279409 0.04 0.0249997" quat="0.707107 0.707107 -0 -0" mesh="bottom_hoof" material="bottom_hoof_material"/>
+            <geom type="mesh" class="collision" pos="0.00279409 0.04 0.0249997" quat="0.707107 0.707107 -0 -0" mesh="bottom_hoof" material="bottom_hoof_material"/>
+            <!-- Part front_hoof_bumper -->
+            <geom type="mesh" class="visual" pos="0.00295495 0.04 0.0250281" quat="0.707107 0.707107 -0 -0" mesh="front_hoof_bumper" material="front_hoof_bumper_material"/>
+            <geom type="mesh" class="collision" pos="0.00295495 0.04 0.0250281" quat="0.707107 0.707107 -0 -0" mesh="front_hoof_bumper" material="front_hoof_bumper_material"/>
+            <!-- Part back_hoof_bumper -->
+            <geom type="mesh" class="visual" pos="0.003 0.04 0.0250024" quat="0.707107 0.707107 -0 -0" mesh="back_hoof_bumper" material="back_hoof_bumper_material"/>
+            <geom type="mesh" class="collision" pos="0.003 0.04 0.0250024" quat="0.707107 0.707107 -0 -0" mesh="back_hoof_bumper" material="back_hoof_bumper_material"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <asset>
+    <mesh file="thighlink.stl"/>
+    <mesh file="front_hoof_bumper.stl"/>
+    <mesh file="9x14mm_axle__threaded.stl"/>
+    <mesh file="shoulderlink.stl"/>
+    <mesh file="legshoulderinterface.stl"/>
+    <mesh file="top_hoof.stl"/>
+    <mesh file="rs03_main.stl"/>
+    <mesh file="20mmodbearing.stl"/>
+    <mesh file="shin_1.stl"/>
+    <mesh file="legshoulderinterface__2.stl"/>
+    <mesh file="shouldercoupler.stl"/>
+    <mesh file="16mmodbearing.stl"/>
+    <mesh file="back_hoof_bumper.stl"/>
+    <mesh file="rs03_horn.stl"/>
+    <mesh file="thigh_1.stl"/>
+    <mesh file="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab.stl"/>
+    <mesh file="ls_locking_collar.stl"/>
+    <mesh file="shin_2.stl"/>
+    <mesh file="thigh_2___face_plate.stl"/>
+    <mesh file="bottom_hoof.stl"/>
+    <mesh file="9x80mm_axle.stl"/>
+    <material name="rs03_horn_material" rgba="0.647059 0.647059 0.647059 1"/>
+    <material name="rs03_main_material" rgba="0.184314 0.184314 0.184314 1"/>
+    <material name="9x14mm_axle__threaded_material" rgba="0.713725 0.760784 0.8 1"/>
+    <material name="thigh_2___face_plate_material" rgba="0.737255 0.937255 0.917647 0.870588"/>
+    <material name="20mmodbearing_material" rgba="0.498039 0.498039 0.498039 1"/>
+    <material name="thigh_1_material" rgba="0.941176 0.87451 0.678431 1"/>
+    <material name="ls_locking_collar_material" rgba="0.647059 0.647059 0.647059 1"/>
+    <material name="legshoulderinterface_material" rgba="0.513725 0.415686 0.733333 1"/>
+    <material name="legshoulderinterface__2_material" rgba="0.513725 0.415686 0.733333 1"/>
+    <material name="shouldercoupler_material" rgba="0.231373 0.380392 0.705882 1"/>
+    <material name="16mmodbearing_material" rgba="0.196078 0.439216 0.0784314 1"/>
+    <material name="shoulderlink_material" rgba="0.85098 0.756863 0.866667 1"/>
+    <material name="thighlink_material" rgba="0.615686 0.811765 0.929412 1"/>
+    <material name="parallel_pin_4_x_14__e5fbf4a0520cb2961a5ef7845930ddab_material" rgba="0.603922 0.647059 0.686275 1"/>
+    <material name="shin_1_material" rgba="0.513725 0.737255 0.407843 1"/>
+    <material name="shin_2_material" rgba="0.513725 0.737255 0.407843 1"/>
+    <material name="9x80mm_axle_material" rgba="0.713725 0.760784 0.8 1"/>
+    <material name="top_hoof_material" rgba="0.647059 0.647059 0.647059 1"/>
+    <material name="bottom_hoof_material" rgba="0.262745 0.282353 0.301961 1"/>
+    <material name="front_hoof_bumper_material" rgba="0.262745 0.282353 0.301961 1"/>
+    <material name="back_hoof_bumper_material" rgba="0.262745 0.282353 0.301961 1"/>
+  </asset>
+  <actuator>
+    <position class="pixel_leg" name="shoulder" joint="shoulder" kp="50" forcerange="-60 60"/>
+    <position class="pixel_leg" name="knee_drive" joint="knee_drive" kp="50" forcerange="-60 60"/>
+  </actuator>
+  <equality>
+    <connect site1="closing_knee_rod_1" site2="closing_knee_rod_2"/>
+    <connect site1="closing_knee_rod_1_z" site2="closing_knee_rod_2_z"/>
+  </equality>
+</mujoco>
